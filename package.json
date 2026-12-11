@@ -1,0 +1,22 @@
+{
+  "name": "dj-mirae-voice-npc",
+  "version": "1.0.0",
+  "description": "DJ Mirae — a voice-first NPC for Twilio Conversation Relay (Twilio Voice AI Hackathon, Track 2)",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "openai": "^4.67.0",
+    "twilio": "^5.3.0",
+    "ws": "^8.18.0"
+  },
+  "license": "MIT"
+}
